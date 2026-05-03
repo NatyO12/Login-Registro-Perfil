@@ -1,0 +1,323 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+/* BODY */
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #ffeafb;
+}
+/* CONTENEDOR */
+.login-container, .registro-container{
+    display:flex;
+    height:100vh;
+}
+/* TITULO */
+h1{
+    font-family: 'The Seansons', serif;
+    font-size:48px;
+    color:#a3869e;
+    margin-bottom:40px;
+}
+/* INPUTS */
+input{
+    width:100%;
+    border:none;
+    border-bottom:2px solid #a3869e;
+    padding:10px;
+    background:transparent;
+}
+/* BOTON */
+button{
+    background:#a3869e;
+    color:white;
+    border: none;
+    padding:15px 40px;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+/* ============================== LOGIN ============================== */
+/* LADO IZQUIERDO */
+.left{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+/* LOGO */
+.left img{
+    width:160px;
+    margin:20px;
+}
+/* FORM */
+.form{
+    width:70%;
+    margin-bottom:20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+/* CONTENEDOR PASSWORD */
+.password{
+    position: relative;
+}
+/* OCULTAR CHECKBOX */
+#toggle{
+    display: none;
+}
+/* ICONO OJO */
+.eye{
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+/* OJO ABIERTO */
+.eye::before{
+    content: "🙉";
+    font-size: 18px;
+}
+/* OJO CERRADO */
+#toggle:checked + .eye::before{
+    content: "🙈";
+}
+/* LINK OLVIDE */
+.forgot{
+    font-size:12px;
+    color:#bea4ba;
+    align-self:flex-end;
+    margin-bottom:20px;
+}
+/* ERROR BOX */
+.error{
+    width:70%;
+    background:#ffabab;
+    color:#a10000;
+    padding:10px;
+    border-radius:8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    cursor: pointer;
+
+}
+/* TEXTO REGISTRO */
+.register{
+    color:#bea4ba;
+    font-size:14px;
+}
+.register a{
+    color:red;
+    font-weight:bold;
+}
+/* LADO DERECHO */
+.right{
+    width:50%;
+    background:url('/image/login.jpg') no-repeat center/cover;
+    position:relative;
+}
+/* TEXTO SOBRE IMAGEN */
+.text{
+    position:absolute;
+    bottom:40px;
+    right:40px;
+    color:white;
+    font-family:'Playfair Display', serif;
+    font-size:42px;
+    font-weight:400
+}
+
+/* ============================== REGISTRO ============================== */
+/* LADO IZQUIERDO */
+.registro-left{
+    width:50%;
+    background:url('/image/registro.jpg') no-repeat center/cover;
+    position:relative;
+}
+/* TEXTO GRANDE */
+.text-left{
+    position:absolute;
+    bottom:40px;
+    left:40px;
+    color:white;
+    font-family:'Playfair Display', serif;
+    font-size:42px;
+    font-weight:400
+}
+.text-left h2{
+    font-size:64px;
+    font-weight:400;
+    line-height:1.1;
+}
+/* LADO DERECHO */
+.registro-right{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+.registro-right img{
+    width:120px;
+}
+/* TITULO */
+.registro-right h1{
+    font-size:40px;
+    margin-bottom: 10px;
+}
+/* FORM */
+.registro-form{
+    width:60%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+/* BOTÓN */
+.registro-right button{
+    margin-top:15px;
+}
+/* LINK LOGIN */
+.login{
+    color:#bea4ba;
+    font-size:14px;
+}
+.login a{
+    color:red;
+    font-weight:bold;
+}
+
+/* ============================== PERFIL ============================== */
+/* HEADER */
+.main-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:white;
+}
+/* LINK IZQUIERDA */
+.comprando{
+    font-size:14px;
+    color:#9c8c9c;
+}
+/* LOGO CENTRO */
+.logo-perfil{
+    width:120px;
+}
+/* ICONO USER */
+.user-icon{
+    font-size:22px;
+}
+/* TITULO */
+.titulo-perfil{
+    text-align:center;
+    font-family:'The Seansons', serif;
+    font-size:60px;
+    color:#9c8c9c;
+    margin:20px 0;
+}
+/* CONTENEDOR */
+.perfil-main{
+    width:60%;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+/* TARJETAS */
+.perfil-item{
+    border:2px dashed #bfa6bf;
+    border-radius:40px;
+    padding:20px 30px;
+    background:white;
+}
+/* HEADER TARJETA */
+.perfil-header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+    font-family:'Poppins';
+    color:#8c6f8c;
+}
+.perfil-header a{
+    font-size:12px;
+    text-decoration:none;
+    color:#8c6f8c;
+}
+/* INPUT */
+.perfil-item input{
+    width:100%;
+    border:none;
+    border-bottom:2px solid #ccc;
+    padding:8px;
+    background:transparent;
+}
+.user-menu{
+    position:relative;
+    cursor:pointer;
+}
+/* MENU OCULTO */
+.dropdown-menu{
+    position:fixed;
+    right: 15px;
+    top:100px;
+    background:#9c8c9c;
+    padding:20px;
+    border-radius:20px;
+    display:none;
+    flex-direction:column;
+    gap:15px;
+}
+/* LINKS */
+.dropdown-menu a{
+    color:white;
+    text-decoration:none;
+    font-family:'Poppins'
+}
+/* HOVER */
+.user-menu:hover .dropdown-menu{
+    display:flex;
+}
+/* ===== FOOTER ===== */
+.footer{
+    margin-top:50px;
+    padding:40px;
+    text-align:center;
+    background:#e9d8e9;
+}
+/* LOGO */
+.footer img{
+    width:120px;
+    margin:10px 0;
+}
+/* REDES */
+.social-icons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:10px;
+}
+/* ICONOS */
+.social-icons img{
+    width:25px;
+    cursor:pointer;
+}
+
+/* ============================== RESPONSIVE MOBILE ============================== */
+@media (max-width: 600px) {
+  .contenedor {
+    width: 100%;
+    padding: 10px;
+  }
+}

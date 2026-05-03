@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Kiikk</title>
+    <link rel="stylesheet" href="/styles/styles.css">
+
+    <!-- FUENTES -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="login-container">
+
+        <!-- LADO IZQUIERDO -->
+        <div class="left">
+
+            <!-- LOGO -->
+            <img src="/image/logo.png">
+
+            <!-- TITULO -->
+            <h1>Bienvenido!</h1>
+        
+            <!-- FORMULARIOS -->
+            <form class="form">
+                <div>
+                    <input type="text" placeholder="User name o Email">
+                </div>
+
+                <div class="form-group password">
+                    <!-- INPUT PASSWORD -->
+                    <input type="password" placeholder="Password">
+                    <!-- CHECKBOX OCULTO -->
+                    <input type="checkbox" id="toggle">
+                    <!-- ICONO (LABEL) -->
+                    <label for="toggle" class="eye"></label>
+                </div>
+
+                <a href="#" class="forgot">Olvide mi contraseña</a>
+
+            </form>
+
+            <div class="error">
+                Usuario o contraseña incorrectos
+                <span class="close">✕</span>
+            </div>
+
+            <a href="/pages/perfil.html"><button type="submit">Iniciar Sesión </button></a>
+
+            <p class="register">
+                ¿No tienes una cuenta? <a href="/pages/registro.html">Registrate</a>
+            </p>
+            <br><br><br>
+        </div>
+
+        <!-- LADO DERECHO -->
+        <div class="right">
+           <div class="text">
+                <h2>Tu estilo</h2>
+                <h2>Tu esencia</h2>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
